@@ -162,4 +162,4 @@ The Gas Detection System using ESP32 and MQ2 sensor was successfully designed an
 
 ## 👨‍💻 Author
 
-Ayush Rajput 
+Ashi Agnihotri
